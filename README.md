@@ -1,1 +1,1 @@
-# Elementor-PDF-Popup
+# Elementor-PDF-Popup Plugin
